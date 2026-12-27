@@ -28,6 +28,13 @@ npm run preview
 npm run build:singlefile
 ```
 
+## Deploy to Cloudflare Workers
+
+Configured via `wrangler.json` using Cloudflare Workers Static Assets (`./dist` with SPA fallback):
+
+- **GitHub Auto-Deploy (Cloudflare Dashboard):** Workers & Pages → Create → Workers → Import a repository → `maxlloyd911/shylendrah-beauty-studio` → Build command `npm run build`, Deploy command `npx wrangler deploy`.
+- **CLI Deploy:** `npm install && npx wrangler login && npm run deploy`
+
 ## 30-Second Photo Swap & Rebrand Guide
 
 All brand copy, handles, quotes, exact ZAR services/prices, booking slots, and chatbot scripts live inside [`src/data/studioData.js`](src/data/studioData.js) under `STUDIO_DATA`:
