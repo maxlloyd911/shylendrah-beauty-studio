@@ -471,4 +471,9 @@ export const STUDIO_DATA = {
     fallbackReply:
       "I'm a preview concierge with curated answers right now—at launch, your live assistant will handle custom quotes and WhatsApp confirmations automatically. Try one of the quick options below:",
   },
+
+  agencyBadge: {
+    label: "Built by Paragon Tech",
+    href: "https://paragon-tech.co.za",
+  },
 };
